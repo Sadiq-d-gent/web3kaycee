@@ -17,7 +17,7 @@ const Footer = () => {
           {/* Social Links */}
           <div className="flex items-center gap-4">
             <a
-              href="https://twitter.com/WEB3KAYCEE"
+              href="https://twitter.com/@web3_Kaycee"
               target="_blank"
               rel="noopener noreferrer"
               className="w-10 h-10 rounded-full glass-card flex items-center justify-center text-muted-foreground hover:text-primary hover:glow-primary transition-all duration-300"
