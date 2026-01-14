@@ -44,7 +44,7 @@ const CTASection = () => {
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
-              href="https://twitter.com/WEB3KAYCEE"
+              href="https://twitter.com/@web3_Kaycee"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-hero-primary inline-flex items-center justify-center gap-2"
@@ -53,7 +53,7 @@ const CTASection = () => {
               <span>DM Me on X</span>
             </a>
             <a
-              href="mailto:contact@web3kaycee.com"
+              href="http://t.me/web3_Kaycee"
               className="btn-hero-secondary inline-flex items-center justify-center gap-2 group"
             >
               <span>Hire Me</span>
